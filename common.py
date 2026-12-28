@@ -1,29 +1,6 @@
-
-from watchdog.observers import Observer
-from watchdog.events import FileSystemEventHandler
-
 from selenium.webdriver.common.by import By
-
 import re
-
 from selenium.webdriver.remote.webelement import WebElement
-
-#=====================================================================================================
-
-class Handler(FileSystemEventHandler):
-    def on_created(self, event):
-        if not event.is_directory:
-            fname = event.src_path
-            re.match(r"?P<>()\.?P<ext>()", fname)
-            if fname.endswith(["png", "jpg"]):
-                pass
-
-'''
-observer = Observer()
-observer.schedule(Handler(), path=".", recursive=False)
-observer.start()
-'''
-
 
 #=====================================================================================================
 

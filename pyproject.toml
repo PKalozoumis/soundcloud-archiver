@@ -9,6 +9,5 @@ dependencies = [
     "mutagen>=1.48.1",
     "rich>=15.0.0",
     "selenium>=4.55.0",
-    "watchdog>=7.1.1",
     "yt-dlp>=2026.12.12",
 ]
