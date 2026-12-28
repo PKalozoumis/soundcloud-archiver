@@ -27,13 +27,7 @@ observer.start()
 
 #=====================================================================================================
 
-class Track:
-    title: str
-    artist: str
-    path: str
-    sound_ext: str
-    thumb_ext: str
-    
+class Track:    
 
     def __init__(self, element: WebElement):
         title = element.find_element(By.CSS_SELECTOR, ".soundTitle__title")
@@ -52,6 +46,9 @@ class Track:
 
         self.type = "album" if  url_info.group("is_album") else "track"
         self.id = url_info.group("id")
+
+        #Position of track in the archive
+        self.index = None
 
     def __str__(self) -> str:
         return f"{self.title} by {self.artist} ({self.path})"

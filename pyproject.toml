@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "more-itertools>=11.2.1",
+    "mutagen>=1.48.1",
     "rich>=15.0.0",
     "selenium>=4.55.0",
     "watchdog>=7.1.1",
