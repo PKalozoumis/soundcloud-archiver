@@ -2,3 +2,10 @@
 *.mp3
 *.jpg
 *.png
+tracks.json
+result
+.venv
+__pycache__
+.github
+tracks-old.json
+*.json
